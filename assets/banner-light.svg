@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
+<title id="t">M.S.M. Sajidh</title>
+<desc id="d">Software engineer building clinical systems for general practice in Sri Lanka, interested in machine learning for health data.</desc>
+<style>
+  .name { font: 700 64px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #1f3b57; letter-spacing: 1px; }
+  .sub  { font: 400 26px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #52606d; }
+  .tag  { font: 600 17px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #8a6a1f; letter-spacing: 3px; }
+  .trace { fill: none; stroke: #0f766e; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round;
+           stroke-dasharray: 2600; stroke-dashoffset: 2600; animation: draw 4.5s ease-out forwards; }
+  .glow { fill: none; stroke: #0f766e; stroke-width: 9; opacity: .12; }
+  .dot { fill: #0f766e; animation: pulse 1.6s ease-in-out infinite; transform-origin: 1140px 252px; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+  @keyframes pulse { 0%,100% { opacity: .35; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.25); } }
+  @media (prefers-reduced-motion: reduce) { .trace { animation: none; stroke-dashoffset: 0; } .dot { animation: none; } }
+</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e7f0f7"/></linearGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#d9e4ee" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="300" rx="18" fill="url(#grid)" opacity=".55"/>
+<text class="tag" x="60" y="62">CLINICAL SYSTEMS · HEALTH DATA · SRI LANKA</text>
+<text class="name" x="60" y="128">M.S.M. Sajidh</text>
+<text class="sub" x="60" y="170">Software engineer building software that clinics rely on, every day.</text>
+<path class="glow" d="M0,252 L70,252 Q85,238 100,252 L120,252 L128,264 L140,190 L152,278 L160,252 L190,252 Q212,230 234,252 L285,252 L355,252 Q370,238 385,252 L405,252 L413,264 L425,190 L437,278 L445,252 L475,252 Q497,230 519,252 L570,252 L640,252 Q655,238 670,252 L690,252 L698,264 L710,190 L722,278 L730,252 L760,252 Q782,230 804,252 L855,252 L925,252 Q940,238 955,252 L975,252 L983,264 L995,190 L1007,278 L1015,252 L1045,252 Q1067,230 1089,252 L1140,252"/>
+<path class="trace" d="M0,252 L70,252 Q85,238 100,252 L120,252 L128,264 L140,190 L152,278 L160,252 L190,252 Q212,230 234,252 L285,252 L355,252 Q370,238 385,252 L405,252 L413,264 L425,190 L437,278 L445,252 L475,252 Q497,230 519,252 L570,252 L640,252 Q655,238 670,252 L690,252 L698,264 L710,190 L722,278 L730,252 L760,252 Q782,230 804,252 L855,252 L925,252 Q940,238 955,252 L975,252 L983,264 L995,190 L1007,278 L1015,252 L1045,252 Q1067,230 1089,252 L1140,252"/>
+<circle class="dot" cx="1140" cy="252" r="7"/>
+</svg>
